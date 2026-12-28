@@ -1,0 +1,7 @@
+geopandas
+matplotlib
+numpy
+openpyxl
+pandas
+scikit-learn
+tqdm
